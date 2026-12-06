@@ -1,0 +1,9 @@
+body {
+    background-color: #cf8383;
+    font-family: Arial, sans-serif;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
